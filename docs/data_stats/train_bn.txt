@@ -1,0 +1,47 @@
+Dataset shape: (9715, 4)
+Total rows: 9715
+
+--- LENGTH STATISTICS ---
+       q_words  a_words  a_chars
+count  9715.00  9715.00  9715.00
+mean     17.05     1.89     9.25
+std       4.69     1.48     9.03
+min       4.00     1.00     1.00
+25%      14.00     1.00     4.00
+50%      17.00     1.00     7.00
+75%      20.00     2.00    12.00
+max      46.00    16.00   107.00
+
+--- ANSWER CHARACTER COMPOSITION ---
+Bangla letters: 0.930
+English letters: 0.058
+Bangla digits: 0.141
+English digits: 0.029
+
+--- TOP 20 MOST COMMON ANSWERS ---
+answer
+২           418
+৩           249
+লাল         189
+নীল         153
+৪           143
+সাদা        118
+সবুজ        115
+গম্বুজ      114
+হলুদ        110
+ডান দিকে     94
+ডান পাশে     94
+লুঙ্গি       82
+১            79
+ইট           71
+কমলা         69
+৫            60
+2            59
+৬            57
+কালো         53
+বাম দিকে     53
+Name: count, dtype: int64
+
+--- ANSWER VOCABULARY ---
+Distinct answers: 4190
+Total answers: 9715

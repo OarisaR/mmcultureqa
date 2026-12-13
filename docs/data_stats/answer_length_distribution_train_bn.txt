@@ -1,0 +1,29 @@
+--- ANSWER LENGTH FREQUENCY ---
+a_words
+1     5586
+2     1784
+3     1452
+4      415
+5      222
+6       70
+7       74
+8       24
+9       35
+10      13
+11      15
+12      13
+13       7
+14       2
+15       2
+16       1
+Name: count, dtype: int64
+
+--- ANSWER LENGTH GROUPS ---
+length_group
+1 word          5586
+2 words         1784
+3–5 words       2089
+6–10 words       216
+More than 10      40
+Name: count, dtype: int64
+Figure(900x500)

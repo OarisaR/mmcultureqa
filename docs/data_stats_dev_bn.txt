@@ -1,0 +1,34 @@
+rows: 997
+
+--- lengths ---
+       q_words  a_words  a_chars
+count    997.0    997.0    997.0
+mean      16.4      1.8      9.5
+std        4.4      1.5      9.0
+min        7.0      1.0      1.0
+25%       13.0      1.0      4.0
+50%       16.0      1.0      6.0
+75%       19.0      2.0     12.0
+max       35.0     14.0     88.0
+
+--- what the answers contain (share of answers) ---
+has Bangla letters : 0.916
+has English letters: 0.071
+has Bangla digits  : 0.117
+has English digits : 0.024
+
+--- most common answers ---
+answer
+লুঙ্গি    48
+২         25
+লাল       23
+৩         20
+সবুজ      14
+সাদা      12
+হলুদ      11
+বাঁশ      11
+রিকশা      7
+গম্বুজ     7
+Name: count, dtype: int64
+
+distinct answers: 646 of 997
